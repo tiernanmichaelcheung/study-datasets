@@ -1,0 +1,1483 @@
+{
+  "schemaVersion": 1,
+  "id": "country-flags",
+  "name": "Country Flags",
+  "description": "Imported from an Anki deck.",
+  "version": 1,
+  "cards": [
+    {
+      "id": "anki-977bafb8fd1f50d89238e4a1",
+      "front": {
+        "media": [
+          "media/843eef68bd5b92a35196943ba31ce440f9736b4c41e9393906676f59019a3114.jpg"
+        ]
+      },
+      "back": {
+        "text": "United States"
+      }
+    },
+    {
+      "id": "anki-887fdccee538dfe43f35625e",
+      "front": {
+        "media": [
+          "media/aa7169914f4c7e408499c18b4f32ac6bef0a5cca11af1e68ffe2dd5ce1427885.jpg"
+        ]
+      },
+      "back": {
+        "text": "Canada"
+      }
+    },
+    {
+      "id": "anki-6570b3bf95ad8477db5862ce",
+      "front": {
+        "media": [
+          "media/4f3e9e11a7d8b49d3329ce688eeb476142485cebab590334fe206c58b594af15.png"
+        ]
+      },
+      "back": {
+        "text": "Mexico"
+      }
+    },
+    {
+      "id": "anki-ea4b77dfac6e793455bc4c66",
+      "front": {
+        "media": [
+          "media/7c7a6b3953e5cc6c683aaa221d3f49b589629765d773db9ca5e89197da9249a3.png"
+        ]
+      },
+      "back": {
+        "text": "Dominican Republic"
+      }
+    },
+    {
+      "id": "anki-34bbce8ac81379872189b1f7",
+      "front": {
+        "media": [
+          "media/cbc17396d7d7556cf393565d3ab048631e4888aa4b03875f81972f4dc8ffb67a.png"
+        ]
+      },
+      "back": {
+        "text": "Puerto Rico"
+      }
+    },
+    {
+      "id": "anki-dab827229b60809368d57c6c",
+      "front": {
+        "media": [
+          "media/82a641273e3fa8fbab2b6c9ce8835b5e24692c577e207d4d4e306ae0f2c68691.jpg"
+        ]
+      },
+      "back": {
+        "text": "US Virgin Islands"
+      }
+    },
+    {
+      "id": "anki-6b25c38101d3a7df4a136411",
+      "front": {
+        "media": [
+          "media/3cfeb083f1e29dba0427d333592cd447ca5382b978d8e622091fde54d5ba1328.png"
+        ]
+      },
+      "back": {
+        "text": "Martinique"
+      }
+    },
+    {
+      "id": "anki-437ed00d316ef45f0635ea79",
+      "front": {
+        "media": [
+          "media/865094bd6695897ea6c75be3bf5c512979dfc702ada6b8a780c9abf6454dd6da.png"
+        ]
+      },
+      "back": {
+        "text": "Bermuda"
+      }
+    },
+    {
+      "id": "anki-8293ad75f22274a8ce3f1192",
+      "front": {
+        "media": [
+          "media/10eeabce85d49eb79f2816e20f8a1f4503475ee35ca6f7e6006e58901047e295.png"
+        ]
+      },
+      "back": {
+        "text": "Curaçao"
+      }
+    },
+    {
+      "id": "anki-6a27b8b1c649f43087846104",
+      "front": {
+        "media": [
+          "media/8944028f6ced78ef5b940b0d695aa28f8c7ae064d2aadc428761bc7aebf85fc7.png"
+        ]
+      },
+      "back": {
+        "text": "Guatemala"
+      }
+    },
+    {
+      "id": "anki-93cd755574cdcb6debe6dc53",
+      "front": {
+        "media": [
+          "media/090f25d86341c74f24d1ff6477a7147aeddbcd5a3dc2e4028d6468790fcc65f0.jpg"
+        ]
+      },
+      "back": {
+        "text": "Costa Rica"
+      }
+    },
+    {
+      "id": "anki-9985fd4d2a8fc1c5199d3d9b",
+      "front": {
+        "media": [
+          "media/43f0bde7bf9931ba4c4da544a8d6e2104834588554fc9969027173876011d897.jpg"
+        ]
+      },
+      "back": {
+        "text": "Panama"
+      }
+    },
+    {
+      "id": "anki-7ba188cea2bd762298a92fe0",
+      "front": {
+        "media": [
+          "media/948e569302666dbdb5c5f3914eef8819d75902480b16ad58de874a5bd53d0de2.png"
+        ]
+      },
+      "back": {
+        "text": "Colombia"
+      }
+    },
+    {
+      "id": "anki-9ddfcaa8b520cab0a3f0fdc4",
+      "front": {
+        "media": [
+          "media/8c996c08f24c8255f945a0fd1c8d965780f1bccf0e5e74f99990889f40647822.png"
+        ]
+      },
+      "back": {
+        "text": "Ecuador"
+      }
+    },
+    {
+      "id": "anki-c0b2b767a6487ea686ca0e49",
+      "front": {
+        "media": [
+          "media/ec226fdd77dcc90af486ff1ba6fa5f68b3cec13cab2f4328f496e4fb5955f777.jpg"
+        ]
+      },
+      "back": {
+        "text": "Peru"
+      }
+    },
+    {
+      "id": "anki-7e31a10b170e12a0e5a3e8cb",
+      "front": {
+        "media": [
+          "media/22d61a7a71b665a206010d60073ae33b7c3df0671a8a47ad3e049343a17f6932.png"
+        ]
+      },
+      "back": {
+        "text": "Chile"
+      }
+    },
+    {
+      "id": "anki-185d829e5ae470aa7ffe2f62",
+      "front": {
+        "media": [
+          "media/9c5b21c7e816601cec88c4c11c2233d51dade52f3a3afa4b6eaca4edeb315bc6.png"
+        ]
+      },
+      "back": {
+        "text": "Bolivia"
+      }
+    },
+    {
+      "id": "anki-cc521b7d03d92473300721e3",
+      "front": {
+        "media": [
+          "media/9f868cecd39d1b2353ad7e091b0eb133d31a8aab373c630ce0aee344e56c9eba.jpg"
+        ]
+      },
+      "back": {
+        "text": "Paraguay"
+      }
+    },
+    {
+      "id": "anki-2052aafe74542d5bbdc6d50d",
+      "front": {
+        "media": [
+          "media/bc30a82a59ac04ce42b5ce3443ad5ac15c196ec89f270350ca5a18016090d5de.jpg"
+        ]
+      },
+      "back": {
+        "text": "Uruguay"
+      }
+    },
+    {
+      "id": "anki-fc5874a7df383844314461d7",
+      "front": {
+        "media": [
+          "media/563b88c0e506764aa376eca830bafe75d150a4ae96eb734ce3349d21e8ff68bb.png"
+        ]
+      },
+      "back": {
+        "text": "Argentina"
+      }
+    },
+    {
+      "id": "anki-511bc5fc6c90d6e3daea50c1",
+      "front": {
+        "media": [
+          "media/3dda8c340a0ea5f86b89f2d1511269f17b2b9342eb9652369658c979fcbd7ee8.png"
+        ]
+      },
+      "back": {
+        "text": "Brazil"
+      }
+    },
+    {
+      "id": "anki-a5fc719202db9f5f02a3e3bf",
+      "front": {
+        "media": [
+          "media/6a212056ce89808884da51aee136535703d9582edeb3a7cf0f560899aa6a1e67.png"
+        ]
+      },
+      "back": {
+        "text": "Falkland Islands"
+      }
+    },
+    {
+      "id": "anki-5a28d5f39fdf1180d6c5ff5d",
+      "front": {
+        "media": [
+          "media/b4c267d492853130aebd55297c8620f64c8ee95c9ae45f7b1f64210665d76cf9.png"
+        ]
+      },
+      "back": {
+        "text": "South Georgia and the South Sandwich Islands"
+      }
+    },
+    {
+      "id": "anki-fa62fcc9d03906ac3c575234",
+      "front": {
+        "media": [
+          "media/fd8bce12fd1b34e7a564970df8c0869401cbdd41ec81f70972627cb928c56e55.png"
+        ]
+      },
+      "back": {
+        "text": "Greenland"
+      }
+    },
+    {
+      "id": "anki-b4633ec2fa4b6ac183e0043c",
+      "front": {
+        "media": [
+          "media/cd0012128695ec3358d3ac21ca97d5c602013552cf004b8eac145ddc639b1e1b.jpg"
+        ]
+      },
+      "back": {
+        "text": "Iceland"
+      }
+    },
+    {
+      "id": "anki-5f5157ae194e302be96325fb",
+      "front": {
+        "media": [
+          "media/665e9bae3ec5c423ce814e6a26d87732a0a886e1f47db40fdbaa0e7e78faed8b.png"
+        ]
+      },
+      "back": {
+        "text": "Norway"
+      }
+    },
+    {
+      "id": "anki-35cd238b639fdedc69d546f9",
+      "front": {
+        "media": [
+          "media/35757b482762698e4efc23ef0b5d01c7bf3d935bd389b7a5652f2f42f19614a6.jpg"
+        ]
+      },
+      "back": {
+        "text": "Sweden"
+      }
+    },
+    {
+      "id": "anki-ae5d5b3a199512625c212dab",
+      "front": {
+        "media": [
+          "media/9daee538b134b30812bdd57581eb8c18d66833816c70010c47f4998130a06c9e.jpg"
+        ]
+      },
+      "back": {
+        "text": "Finland"
+      }
+    },
+    {
+      "id": "anki-3b721d51a4aefa4687526843",
+      "front": {
+        "media": [
+          "media/62364be18d3d68bea21c318e23e58c280ea4c34aaebaaa758e648cf4ea707293.jpg"
+        ]
+      },
+      "back": {
+        "text": "Ireland"
+      }
+    },
+    {
+      "id": "anki-2f31dfb3b117da72f3371cd5",
+      "front": {
+        "media": [
+          "media/02a88276e9d98b168f8c269f8bdc97d0cdecce0ff4ce6d8072bd1460004d54d5.jpg"
+        ]
+      },
+      "back": {
+        "text": "United Kingdom"
+      }
+    },
+    {
+      "id": "anki-ac7f83cce2215bf99b5b8dbf",
+      "front": {
+        "media": [
+          "media/92d92202ece23d8146b33b927a17cb363ff986aacc824a56765da2aac5fdddec.png"
+        ]
+      },
+      "back": {
+        "text": "Wales"
+      }
+    },
+    {
+      "id": "anki-3a534171c12bd8473e507db3",
+      "front": {
+        "media": [
+          "media/117c186969928d75a3fba73821b3244ce51ae271c2093a898bd842dc1c6cac39.png"
+        ]
+      },
+      "back": {
+        "text": "Scotland"
+      }
+    },
+    {
+      "id": "anki-0709ba549f3fd0587b2eaafc",
+      "front": {
+        "media": [
+          "media/869f854bd95a119ecd326ddfd17dadd2cb13c258ec85fb7fb71d6a79a14f96d8.jpg"
+        ]
+      },
+      "back": {
+        "text": "Isle of Man"
+      }
+    },
+    {
+      "id": "anki-e68abfa9de3ae38ff2a87007",
+      "front": {
+        "media": [
+          "media/0e83771665ff696cf863a3ee4405186c101fb687b49b278c721273b8c7ff1d6e.jpg"
+        ]
+      },
+      "back": {
+        "text": "Faroe Islands"
+      }
+    },
+    {
+      "id": "anki-6541e3fc5b756b8977f9a6d2",
+      "front": {
+        "media": [
+          "media/3621c1224d792a3185cbbfe1bdae07503956972c1c5aa861ae4979ee80bdcdd9.png"
+        ]
+      },
+      "back": {
+        "text": "Portugal"
+      }
+    },
+    {
+      "id": "anki-41ed027201830b632f915a6e",
+      "front": {
+        "media": [
+          "media/80877eb5bcee0a54f942cee197746ce77c11e2666fd66fd6e99211f0329a3489.png"
+        ]
+      },
+      "back": {
+        "text": "Spain"
+      }
+    },
+    {
+      "id": "anki-dc53a34b777784e0d6e2c411",
+      "front": {
+        "media": [
+          "media/d276472e5defec82eef319ad4ed44896107ffce8cad5f0c60ecead3c6bb8d4e7.jpg"
+        ]
+      },
+      "back": {
+        "text": "Gibraltar"
+      }
+    },
+    {
+      "id": "anki-c553b4e7aaa9ebedec389083",
+      "front": {
+        "media": [
+          "media/ec434c20e3b97048dd6d48912e4a6b0c99addac44791bc31586d7ab2b48b94ae.jpg"
+        ]
+      },
+      "back": {
+        "text": "Andorra"
+      }
+    },
+    {
+      "id": "anki-9481bc7853182bfd70301c28",
+      "front": {
+        "media": [
+          "media/5d9211e2fea3c15bbb06a86973967f3414b937f34f241a9b17754bf2f20c52fe.png"
+        ]
+      },
+      "back": {
+        "text": "France"
+      }
+    },
+    {
+      "id": "anki-a73395d2f85e6bfd1ced1e8b",
+      "front": {
+        "media": [
+          "media/6170cb2e13b36cfcd548ac13727e914ba61cb3548e66dd0160b937db04cbf5eb.jpg"
+        ]
+      },
+      "back": {
+        "text": "Jersey"
+      }
+    },
+    {
+      "id": "anki-5e948da1592713cca0a49bb3",
+      "front": {
+        "media": [
+          "media/4002aca3c71bfebf46432d2ae6467f7748235fc631a70c272e0cf4297718aee0.jpg"
+        ]
+      },
+      "back": {
+        "text": "Monaco"
+      }
+    },
+    {
+      "id": "anki-d9470919e23bc571cf80e166",
+      "front": {
+        "media": [
+          "media/39e04e965ebf1ee285c8523a00a2f9e2c9f267caab5053d16ef81fd155cb4386.jpg"
+        ]
+      },
+      "back": {
+        "text": "Belgium"
+      }
+    },
+    {
+      "id": "anki-4d73c89b91c5e1f6a142d7fa",
+      "front": {
+        "media": [
+          "media/14aed9b799afdcbb2ba41a4538bd99bfa36c46f81e8b301ff35b87e3685edab0.png"
+        ]
+      },
+      "back": {
+        "text": "Luxembourg"
+      }
+    },
+    {
+      "id": "anki-dffa3b3fd7c0d2f0d0d91d9d",
+      "front": {
+        "media": [
+          "media/86b4ea4c9a9874efe9afcaab20899d5028d9717fa1b3c6dfd617d6464cd914f3.png"
+        ]
+      },
+      "back": {
+        "text": "Netherlands"
+      }
+    },
+    {
+      "id": "anki-cd13fe2ed7e31409cd4b7d1c",
+      "front": {
+        "media": [
+          "media/00485145d39191734d05efdc64c594fa2644a1243ae1ecca297f41b819f92255.png"
+        ]
+      },
+      "back": {
+        "text": "Italy"
+      }
+    },
+    {
+      "id": "anki-7c0a4c163c9e7dc9020e9429",
+      "front": {
+        "media": [
+          "media/87a722d752656b0abff30214d94f6f626eb9ca1566f3318c2421d884ff4e30fa.jpg"
+        ]
+      },
+      "back": {
+        "text": "San Marino"
+      }
+    },
+    {
+      "id": "anki-6a79068c13d3094dde65af0c",
+      "front": {
+        "media": [
+          "media/685d6b419344cef3631ad05cefc20e63007382112d6eeb1b634a80bba3eec9c8.jpg"
+        ]
+      },
+      "back": {
+        "text": "Malta"
+      }
+    },
+    {
+      "id": "anki-6de74c7f1e65116f97d8a8cb",
+      "front": {
+        "media": [
+          "media/d710d8fdf7cc145eac0592bd5b6e6aeb3567e46b974cc2caff8f48374b667fb2.png"
+        ]
+      },
+      "back": {
+        "text": "Switzerland"
+      }
+    },
+    {
+      "id": "anki-10c4c5d379931761ca35c31f",
+      "front": {
+        "media": [
+          "media/4fb414e9f1ef96a8f4466490516c319dec6b7900fcf2c1e58ee0fe07ce7a1407.png"
+        ]
+      },
+      "back": {
+        "text": "Liechtenstein"
+      }
+    },
+    {
+      "id": "anki-519f1f88879f4f2e06b3dcb8",
+      "front": {
+        "media": [
+          "media/92a93a69b07dc2dfab88a55b6dcdbaf12945d0978968e0811a80eebeaaa8836a.png"
+        ]
+      },
+      "back": {
+        "text": "Germany"
+      }
+    },
+    {
+      "id": "anki-a0e979acb0fde0fc32ecdf84",
+      "front": {
+        "media": [
+          "media/d050185a7db8a0fe50b6416a5c0b32cc8138272712a51e62b3219dc1ea97d093.jpg"
+        ]
+      },
+      "back": {
+        "text": "Denmark"
+      }
+    },
+    {
+      "id": "anki-49ae6d3bf0aa0f83145638df",
+      "front": {
+        "media": [
+          "media/b9c2c2a35cabf50f34c6305f2c14b4441ebd670f07f0acf698fdd318ba2aa047.png"
+        ]
+      },
+      "back": {
+        "text": "Poland"
+      }
+    },
+    {
+      "id": "anki-66466c3fb21d817b911a0d38",
+      "front": {
+        "media": [
+          "media/07012d1b9fb93220077e47438246cef5e429a00c6d670a429f1cdb383c82199d.png"
+        ]
+      },
+      "back": {
+        "text": "Czech Republic"
+      }
+    },
+    {
+      "id": "anki-b398e33991a371af1960150f",
+      "front": {
+        "media": [
+          "media/3991d55a8e19cf5f5a320ab9aecce08fb5171b63bdf79a2a6ad1d915f971d237.jpg"
+        ]
+      },
+      "back": {
+        "text": "Slovakia"
+      }
+    },
+    {
+      "id": "anki-0725a994a797054b0845eb61",
+      "front": {
+        "media": [
+          "media/3f40a0fc525800fe5051560807a9744bc98c02be6c5780493c6164f6b4ddecd7.png"
+        ]
+      },
+      "back": {
+        "text": "Austria"
+      }
+    },
+    {
+      "id": "anki-4cc9e0a394808512a2aa695e",
+      "front": {
+        "media": [
+          "media/26b3e9b6a37e1878c63a32cc62a982c38f2c06bfbad08d95364bcacf4863aa4e.png"
+        ]
+      },
+      "back": {
+        "text": "Hungary"
+      }
+    },
+    {
+      "id": "anki-ba5a7910886e668924c2ad1d",
+      "front": {
+        "media": [
+          "media/171cfc129649ae587cccdccc6e9b6f6a952c18dbc2f204c9999c6f7adac657bc.jpg"
+        ]
+      },
+      "back": {
+        "text": "Slovenia"
+      }
+    },
+    {
+      "id": "anki-fff32422e5c1517f9d40224d",
+      "front": {
+        "media": [
+          "media/66fe27ad94692064a06b74fd1825a307f4be203396edb0ecba255fd9da10cf94.jpg"
+        ]
+      },
+      "back": {
+        "text": "Croatia"
+      }
+    },
+    {
+      "id": "anki-43509346e8fa98bed9ec43a2",
+      "front": {
+        "media": [
+          "media/7faf14c221b008e2198a52467356d186b08231c119d0f564ad0ed9eb5e796c29.png"
+        ]
+      },
+      "back": {
+        "text": "Bosnia and Herzegovina"
+      }
+    },
+    {
+      "id": "anki-0c34f4357b0008a872d94891",
+      "front": {
+        "media": [
+          "media/22ca1a924e72629fa5cd33a759f9d638f9118a643db92a9ed9e4fb775b6b0932.jpg"
+        ]
+      },
+      "back": {
+        "text": "Montenegro"
+      }
+    },
+    {
+      "id": "anki-3fd89f3dadc2a1e7fc82a06c",
+      "front": {
+        "media": [
+          "media/b12cbe1ca87b8d52a8484fcbb9c1a7443293bf1735dc44055999b037a084c5ba.png"
+        ]
+      },
+      "back": {
+        "text": "Albania"
+      }
+    },
+    {
+      "id": "anki-65c05532e5686bec902a0d2e",
+      "front": {
+        "media": [
+          "media/074ca1f62349baf76dfda29a57e80c0c1f62016d4863e383c8e8980939b3fd5d.jpg"
+        ]
+      },
+      "back": {
+        "text": "Serbia"
+      }
+    },
+    {
+      "id": "anki-be83c51d7d9db2708700d1c5",
+      "front": {
+        "media": [
+          "media/66aec00a778c91f9dd0014eb165bf6b5f776082bde04f7f6a0c1e3ab55c27de9.png"
+        ]
+      },
+      "back": {
+        "text": "Kosovo"
+      }
+    },
+    {
+      "id": "anki-325a6e644f81fa9cb94745bf",
+      "front": {
+        "media": [
+          "media/050e7891b27cded7ca557a20039d48340e46ce7d857c98fb7a1e5b6fa087733b.jpg"
+        ]
+      },
+      "back": {
+        "text": "North Macedonia"
+      }
+    },
+    {
+      "id": "anki-d21271c14dfc033d8a1ccce2",
+      "front": {
+        "media": [
+          "media/bca539e81969dec1a1af84769de1424731581e03cc68679715b6f42edbd6513d.png"
+        ]
+      },
+      "back": {
+        "text": "Greece"
+      }
+    },
+    {
+      "id": "anki-a677d63c5f81cedd626f52d4",
+      "front": {
+        "media": [
+          "media/f9a04cd33a6ad4a182720cfeb96bafde4e2fbb3cc338c5c7f2b752934438a561.jpg"
+        ]
+      },
+      "back": {
+        "text": "Cyprus"
+      }
+    },
+    {
+      "id": "anki-838ec4f74d8bb8c85a480fa4",
+      "front": {
+        "media": [
+          "media/7cc761eff38ed50d483995ff2fc9538b5811f870d5a2e82277d5b6ba8d11a4fa.jpg"
+        ]
+      },
+      "back": {
+        "text": "Turkey"
+      }
+    },
+    {
+      "id": "anki-3c089f949153ab3080862809",
+      "front": {
+        "media": [
+          "media/92f98bfab23502f46f759a3cba078ab0f722c63aa145224ca874947404438242.png"
+        ]
+      },
+      "back": {
+        "text": "Romania"
+      }
+    },
+    {
+      "id": "anki-cc9245f79cb5cba1c2fafbd8",
+      "front": {
+        "media": [
+          "media/953186d70b19604f1bbd05bf38e64e76f162e9c419736dbe869547a17cbda7aa.jpg"
+        ]
+      },
+      "back": {
+        "text": "Bulgaria"
+      }
+    },
+    {
+      "id": "anki-7311bedb57167242cb03a90f",
+      "front": {
+        "media": [
+          "media/566e722efa299d1068e944c9fb0028250d031a9433ccd2b127cd7dbf871ca201.jpg"
+        ]
+      },
+      "back": {
+        "text": "Estonia"
+      }
+    },
+    {
+      "id": "anki-6b2f02ec828df389a2d10dc9",
+      "front": {
+        "media": [
+          "media/2b244362a62913ad86ac762f6094d603f0cdf5449c839aab00651a7c35365ab9.jpg"
+        ]
+      },
+      "back": {
+        "text": "Latvia"
+      }
+    },
+    {
+      "id": "anki-3f873c2f15e76f19a011b638",
+      "front": {
+        "media": [
+          "media/34e53ad6e99e9074246d765b2b1d1cdc614c66e925482671a92eaefe6cbf7c6d.jpg"
+        ]
+      },
+      "back": {
+        "text": "Lithuania"
+      }
+    },
+    {
+      "id": "anki-37a8c2fe41a11fdad2b043c7",
+      "front": {
+        "media": [
+          "media/bf7591019620d540d220051e4a32c7efbf27651bdbd7478e59a7a5d258d20190.png"
+        ]
+      },
+      "back": {
+        "text": "Ukraine"
+      }
+    },
+    {
+      "id": "anki-9eec681bdd5003372c3dc294",
+      "front": {
+        "media": [
+          "media/5436e7d56bea7bb4380d33d3fba6516c62ae4776a10fde6a925f4de4a4207d5a.png"
+        ]
+      },
+      "back": {
+        "text": "Russia"
+      }
+    },
+    {
+      "id": "anki-a40d3b173f3b0e5fc58e9af1",
+      "front": {
+        "media": [
+          "media/d152927e50d8c610c33d2be27e91a4d28eccdae11ba6814c8ba6050cbeb2ccbb.jpg"
+        ]
+      },
+      "back": {
+        "text": "Georgia"
+      }
+    },
+    {
+      "id": "anki-5239be9d66d2b74f40458f4d",
+      "front": {
+        "media": [
+          "media/52f61223340099e1b75ceb36ad4e7f67bdaef6be40da59a7c174f6be5fbfe176.jpg"
+        ]
+      },
+      "back": {
+        "text": "Kazakhstan"
+      }
+    },
+    {
+      "id": "anki-f5ee792fb3dfcab495997f04",
+      "front": {
+        "media": [
+          "media/0977a9c1f0635038ee2dfcd6982940ac81bf3e72ac18e157b403104dd245ac25.png"
+        ]
+      },
+      "back": {
+        "text": "Mongolia"
+      }
+    },
+    {
+      "id": "anki-5a2b220f8825d8b127b45a4c",
+      "front": {
+        "media": [
+          "media/002d3e2e9e54cbf6cb5476de711f8a4b1f979a330791fa2a4c6323ee6235467e.jpg"
+        ]
+      },
+      "back": {
+        "text": "Tajikistan"
+      }
+    },
+    {
+      "id": "anki-908d43bdc2bf81b3ae50a623",
+      "front": {
+        "media": [
+          "media/40ad8c4855ef1e88ad229a9c7121585fc2d3b6567247998120e610a21b237a58.jpg"
+        ]
+      },
+      "back": {
+        "text": "Lebanon"
+      }
+    },
+    {
+      "id": "anki-569f5f8fd0981a3881d5471f",
+      "front": {
+        "media": [
+          "media/71d72f2839f3086364a2cd76cbec99ca57fd3047e5bbe1eb59c0fccd93ee2aab.png"
+        ]
+      },
+      "back": {
+        "text": "Israel"
+      }
+    },
+    {
+      "id": "anki-fb5dd3eead57d7ec0ac3b080",
+      "front": {
+        "media": [
+          "media/c054e59be2bc68f966c2bf37ddb99924675998be50d5881c1d58a9761c290812.jpg"
+        ]
+      },
+      "back": {
+        "text": "Palestine"
+      }
+    },
+    {
+      "id": "anki-876266afbcbdcf164af4d824",
+      "front": {
+        "media": [
+          "media/67fbf6a77d9a8a4433cbb9ea4d5ccfe8f136da1f39f911f45937fea836453fe2.jpg"
+        ]
+      },
+      "back": {
+        "text": "Jordan"
+      }
+    },
+    {
+      "id": "anki-44e249775176f5fb3d27e7d8",
+      "front": {
+        "media": [
+          "media/7bc2fe1fe9b0454279107149435dc59516f053d76cd7443d6306a2ae85a4f680.png"
+        ]
+      },
+      "back": {
+        "text": "Qatar"
+      }
+    },
+    {
+      "id": "anki-b39ca9f2761797411f9cdfa1",
+      "front": {
+        "media": [
+          "media/674b4079adc173d32a69059f0bb0f086b022bd7caf2b59a9b19c2c12fd6af204.jpg"
+        ]
+      },
+      "back": {
+        "text": "United Arab Emirates"
+      }
+    },
+    {
+      "id": "anki-b0c0de4e8b10eb46068b7180",
+      "front": {
+        "media": [
+          "media/026feee615bf5284dd728d02f1f8e68be4a9dfd1472ecd51b4e9da5caf772d29.png"
+        ]
+      },
+      "back": {
+        "text": "Oman"
+      }
+    },
+    {
+      "id": "anki-67a4c46556756d55ae530b69",
+      "front": {
+        "media": [
+          "media/3be015bf202d07fd12b373dc61b6b4d4726bb9585c6fbc9dc6b8d6e57bfa48a8.jpg"
+        ]
+      },
+      "back": {
+        "text": "China"
+      }
+    },
+    {
+      "id": "anki-3a3dd250cb1182a0584ce901",
+      "front": {
+        "media": [
+          "media/572e16216798c6f87189bd82006e987b0f4c2d57f9c7874818e3a95e54a1087f.png"
+        ]
+      },
+      "back": {
+        "text": "Iraq"
+      }
+    },
+    {
+      "id": "anki-ecbbecbf8685a18a044ca6a4",
+      "front": {
+        "media": [
+          "media/7cfc54a2ac08504e23d2acb4e0c865048c4748aca3da2b9d05bf0410f6dece8e.png"
+        ]
+      },
+      "back": {
+        "text": "Afghanistan"
+      }
+    },
+    {
+      "id": "anki-527416c8fbee79c477762e37",
+      "front": {
+        "media": [
+          "media/e97cd605ce21672f7f8b3a6c8a30bc44ff037be1a1536307eb175c7f114db10c.jpg"
+        ]
+      },
+      "back": {
+        "text": "Pakistan"
+      }
+    },
+    {
+      "id": "anki-429cfb9328726a3365f416b9",
+      "front": {
+        "media": [
+          "media/6d966699e090633cb81ffa3317880579541067f4e47881b9de77e9f3ec429479.jpg"
+        ]
+      },
+      "back": {
+        "text": "India"
+      }
+    },
+    {
+      "id": "anki-d7072ccff75640069c36062f",
+      "front": {
+        "media": [
+          "media/1f73ddc18d37b21a7073c158367184cde3c092e23a43ef53d2aae72ad1394015.png"
+        ]
+      },
+      "back": {
+        "text": "Nepal"
+      }
+    },
+    {
+      "id": "anki-7fbcf016a7339fc0c3b4eda1",
+      "front": {
+        "media": [
+          "media/7bba92883f20211b9d1c558210c80ec9c3782c4717107001f1e22c99a0742f0d.jpg"
+        ]
+      },
+      "back": {
+        "text": "Bhutan"
+      }
+    },
+    {
+      "id": "anki-c0d9e4c6bb4ecb42c05997bf",
+      "front": {
+        "media": [
+          "media/c8aa282ecd3b29f27a4c2ab00faa9344dbaede599913ac25e882ae7e3ae56070.jpg"
+        ]
+      },
+      "back": {
+        "text": "Bangladesh"
+      }
+    },
+    {
+      "id": "anki-390770d43a98758c411f2374",
+      "front": {
+        "media": [
+          "media/c51e98ab57b4fa0302c7ac32070dbbbc3fbdd33dc1dd74f17e610e2c892ca3dc.jpg"
+        ]
+      },
+      "back": {
+        "text": "Sri Lanka"
+      }
+    },
+    {
+      "id": "anki-50159044f5e1e01b4d9a0d09",
+      "front": {
+        "media": [
+          "media/32d5d75ee9cf39a09943d0ffb65788db66ad63179ff9693d769295b835b9bce3.png"
+        ]
+      },
+      "back": {
+        "text": "Japan"
+      }
+    },
+    {
+      "id": "anki-22be149533ed0ab1cdc93e04",
+      "front": {
+        "media": [
+          "media/ce719278839ea98526c7a4af4d773166165a67313db969672ce741ebb02f15ff.png"
+        ]
+      },
+      "back": {
+        "text": "South Korea"
+      }
+    },
+    {
+      "id": "anki-323f23dc78013eec8258e8fa",
+      "front": {
+        "media": [
+          "media/3f961ed68de7f166f021ddb1ea7f45529c1a3630a971245acd1d5e8cdc9fe9ed.png"
+        ]
+      },
+      "back": {
+        "text": "Taiwan"
+      }
+    },
+    {
+      "id": "anki-5192cd0ba6e662085192cadf",
+      "front": {
+        "media": [
+          "media/89e04f0b651829e5bc366826fb7cb3ce36046a5510b5b923258e8a4cd5128071.jpg"
+        ]
+      },
+      "back": {
+        "text": "Hong Kong"
+      }
+    },
+    {
+      "id": "anki-3633e5ff35d187c5795bfbf8",
+      "front": {
+        "media": [
+          "media/f16e27c83594f4c59ecdaf3e092d14738a809f9ff815a447b02b4e06e1eb5f4d.png"
+        ]
+      },
+      "back": {
+        "text": "Macao"
+      }
+    },
+    {
+      "id": "anki-4f797a33f9c618609914e055",
+      "front": {
+        "media": [
+          "media/9fc629156e6343fbef01340dffab2826a13a9584446863e1e8c310927f853064.png"
+        ]
+      },
+      "back": {
+        "text": "Vietnam"
+      }
+    },
+    {
+      "id": "anki-4824d493af2769159b1a25e7",
+      "front": {
+        "media": [
+          "media/1fea288852a739864507b6ea7e05b9a0e72d947a1897707ac08e4c321f96fa54.png"
+        ]
+      },
+      "back": {
+        "text": "Laos"
+      }
+    },
+    {
+      "id": "anki-f8493d627b841ef2c0eda927",
+      "front": {
+        "media": [
+          "media/14a9a29f7ad3d42b3f4098aedd3dba61737eda55903586b33281a877e734c20d.jpg"
+        ]
+      },
+      "back": {
+        "text": "Thailand"
+      }
+    },
+    {
+      "id": "anki-f1b3d9ad2ae16af7900f3c38",
+      "front": {
+        "media": [
+          "media/1b4a2a47e49e8f0843802a43f8c915a0f734d2f1dd0cfdb1ac9710991cbc9553.png"
+        ]
+      },
+      "back": {
+        "text": "Cambodia"
+      }
+    },
+    {
+      "id": "anki-c363def6e110826492d01e1f",
+      "front": {
+        "media": [
+          "media/fa706a06e332d73c8c565e5e3f5e49fae498431284e60127c6bbd36c5fff255a.jpg"
+        ]
+      },
+      "back": {
+        "text": "Malaysia"
+      }
+    },
+    {
+      "id": "anki-1b3608af7e8e6cc44f5f0dd8",
+      "front": {
+        "media": [
+          "media/ac15ee6fb3f783967669310e8d544a8091b8f338a373c3dc820c7e0355530fcb.png"
+        ]
+      },
+      "back": {
+        "text": "Singapore"
+      }
+    },
+    {
+      "id": "anki-9d502da86dbf12da5abc9cf3",
+      "front": {
+        "media": [
+          "media/4002aca3c71bfebf46432d2ae6467f7748235fc631a70c272e0cf4297718aee0.jpg"
+        ]
+      },
+      "back": {
+        "text": "Indonesia"
+      }
+    },
+    {
+      "id": "anki-a185b9e4017e5a0da1790084",
+      "front": {
+        "media": [
+          "media/2f55df7aea0e0a89acc0d0f53ad03b737be4cfd0f2002b9ff58d4b06c3f92240.png"
+        ]
+      },
+      "back": {
+        "text": "Philippines"
+      }
+    },
+    {
+      "id": "anki-73ef438d71c6a86eab847b14",
+      "front": {
+        "media": [
+          "media/5627d7664956f7887e3123bfe48b71fd6b7aa4b5b0689686b1524634068e2f20.png"
+        ]
+      },
+      "back": {
+        "text": "Cocos Islands"
+      }
+    },
+    {
+      "id": "anki-4c0333fdbb65e95a2d06a0b8",
+      "front": {
+        "media": [
+          "media/8743aff5259dd9d71acef8a08032c89debc147ae70ab768b46e0dd92f2bfd707.jpg"
+        ]
+      },
+      "back": {
+        "text": "Christmas Island"
+      }
+    },
+    {
+      "id": "anki-4f94c04d172ce86e158833a9",
+      "front": {
+        "media": [
+          "media/f4a99bfcf390c019a30561a3f496adcffe40553192723f2852e0a0f9696126a3.png"
+        ]
+      },
+      "back": {
+        "text": "Guam"
+      }
+    },
+    {
+      "id": "anki-fc9d009ac1b4497679e7d1ce",
+      "front": {
+        "media": [
+          "media/3b1cc4228e1757ffa1aab9acaad373ca5a85ed3f8faca627031d78f7517d0a61.jpg"
+        ]
+      },
+      "back": {
+        "text": "Northern Mariana Islands"
+      }
+    },
+    {
+      "id": "anki-0e6ddc820a28e3203acae992",
+      "front": {
+        "media": [
+          "media/9cf2a7f44cc0daf9b6a52c6ecb8d7b0978373711c2536b7fef178ea891e37cc3.png"
+        ]
+      },
+      "back": {
+        "text": "Vanuatu"
+      }
+    },
+    {
+      "id": "anki-7800af9d07c28ff8c2f33858",
+      "front": {
+        "media": [
+          "media/028f62ef6cbbfb6b7f37a58eae44a63322e40ebeb354c1872d476256ecdb4266.jpg"
+        ]
+      },
+      "back": {
+        "text": "British Indian Ocean Territory"
+      }
+    },
+    {
+      "id": "anki-6adb4dbd02fd6f88e3b36dea",
+      "front": {
+        "media": [
+          "media/14165574df1e712ac35e31b33bb1b9f8658ec1f2fdf83f7def88794ebde8ff84.png"
+        ]
+      },
+      "back": {
+        "text": "Australia"
+      }
+    },
+    {
+      "id": "anki-26d1c023ecaa1ccc1109bc27",
+      "front": {
+        "media": [
+          "media/8a902573d344c06b64c1124f0af1964ba2ef7cbd14ecec9f566dd4dbbd0ce3d6.png"
+        ]
+      },
+      "back": {
+        "text": "New Zealand"
+      }
+    },
+    {
+      "id": "anki-c3367414e45fef0354cd9fb6",
+      "front": {
+        "media": [
+          "media/a0a9ee47bc70aaffe5b86c47d5b266e98d7013c77cb1e0f415a78fa231befb49.png"
+        ]
+      },
+      "back": {
+        "text": "Egypt"
+      }
+    },
+    {
+      "id": "anki-36a6f7ce3466c680a35fd487",
+      "front": {
+        "media": [
+          "media/1afa836a471b04db039a2906470ce55a387783d66f38f0f63bb7d62cb286fc92.png"
+        ]
+      },
+      "back": {
+        "text": "Tunisia"
+      }
+    },
+    {
+      "id": "anki-7602cf7668393a69a6eae46c",
+      "front": {
+        "media": [
+          "media/fea6b0a032a124025aba9b6cb185289ba23d0dda0a68a3cb625ce622b5130fed.jpg"
+        ]
+      },
+      "back": {
+        "text": "Senegal"
+      }
+    },
+    {
+      "id": "anki-aa5bb24f5a33f3b95fa2da87",
+      "front": {
+        "media": [
+          "media/27868f1348fc335f573a68709e64bb6a5a2fe7cba4f72d1dd64bfe009b3ff2ca.jpg"
+        ]
+      },
+      "back": {
+        "text": "Mali"
+      }
+    },
+    {
+      "id": "anki-828f70cc14b47a22598a4722",
+      "front": {
+        "media": [
+          "media/e8ff0085df3e244a094083c89f18a6f2eb6bec8f0094795d252b87ac6e10b080.jpg"
+        ]
+      },
+      "back": {
+        "text": "Ghana"
+      }
+    },
+    {
+      "id": "anki-0856ed82600851bbfb807726",
+      "front": {
+        "media": [
+          "media/fbbb7b600de3707a21abac39c07a2aa5f35bb0fb715c59f70c8035cd328dd999.jpg"
+        ]
+      },
+      "back": {
+        "text": "Nigeria"
+      }
+    },
+    {
+      "id": "anki-a64981e309dad33e06c12adb",
+      "front": {
+        "media": [
+          "media/0db0270020f50f8036e18e1076ee28b1fbf958ea63a97e5dd1c183c9c8d6e11f.jpg"
+        ]
+      },
+      "back": {
+        "text": "Uganda"
+      }
+    },
+    {
+      "id": "anki-c7fd05f0171a6a49dfcaa0aa",
+      "front": {
+        "media": [
+          "media/185e19eb2646a930461967b3daaaefbe8e344ef671910761afbfcc063566b8a2.png"
+        ]
+      },
+      "back": {
+        "text": "Kenya"
+      }
+    },
+    {
+      "id": "anki-5649e2cd76210493c8410f96",
+      "front": {
+        "media": [
+          "media/974bf31afdedeb043cb9762a882a73148bf6f03fbfd8b0e5ffdecd38d2fac2b0.png"
+        ]
+      },
+      "back": {
+        "text": "Rwanda"
+      }
+    },
+    {
+      "id": "anki-f61083cd034da609f1257adf",
+      "front": {
+        "media": [
+          "media/d0076066b36d7c4c44236f969584dd709348a19511d55b44d0d8bd3f666fb76a.jpg"
+        ]
+      },
+      "back": {
+        "text": "Tanzania"
+      }
+    },
+    {
+      "id": "anki-f14002cd3ebeb1d3171da156",
+      "front": {
+        "media": [
+          "media/ecd7a3299c39c2ee5a2b208c01511ab3b43bb136087cae8939310205a3799ffb.jpg"
+        ]
+      },
+      "back": {
+        "text": "Namibia"
+      }
+    },
+    {
+      "id": "anki-931587744bfd4fb3cc74ed47",
+      "front": {
+        "media": [
+          "media/711bbd85583bc9202e4171c3c0a52c953f6861dc9d650c82b98d7aa9c330c10c.jpg"
+        ]
+      },
+      "back": {
+        "text": "Botswana"
+      }
+    },
+    {
+      "id": "anki-99cfe26d9d0828a408068503",
+      "front": {
+        "media": [
+          "media/4967eba219450a4c389e62e8ab4dcafe82ff6047e303e7b6cca6761ba0c784dc.png"
+        ]
+      },
+      "back": {
+        "text": "South Africa"
+      }
+    },
+    {
+      "id": "anki-71c0fb5f671ad3d490744e85",
+      "front": {
+        "media": [
+          "media/4a93f89e6e58fc67d35a5dff831e3fddf632e3bc5b0cea15d0e48d9fb4d3a85a.jpg"
+        ]
+      },
+      "back": {
+        "text": "Lesotho"
+      }
+    },
+    {
+      "id": "anki-f44c4c9fcdef7a9e358edc87",
+      "front": {
+        "media": [
+          "media/a58af1ba31388bded61918fc1e7081d5bc8706f67c5704f48d039a6f1a50c4a1.png"
+        ]
+      },
+      "back": {
+        "text": "Eswatini"
+      }
+    },
+    {
+      "id": "anki-754368f42796311f0b25727e",
+      "front": {
+        "media": [
+          "media/1f1f13613c216edd8e6f1d6087bc6f99129102134fe9ccd24dfdb67611e095bb.jpg"
+        ]
+      },
+      "back": {
+        "text": "Madagascar"
+      }
+    },
+    {
+      "id": "anki-d8bb02d3ec5c0f42c721e725",
+      "front": {
+        "media": [
+          "media/4ec34076a4a8ee6ab5cb4b4815e34133be93d4237c4e6b6dbad39ebda9418ec1.png"
+        ]
+      },
+      "back": {
+        "text": "Réunion"
+      }
+    },
+    {
+      "id": "anki-4f9a6ccaf097df6506e0303f",
+      "front": {
+        "media": [
+          "media/8bde79d9f814034f434a0695a087e2d0590b716cd39441b9cad2e7134d973396.png"
+        ]
+      },
+      "back": {
+        "text": "Pitcairn Islands"
+      }
+    },
+    {
+      "id": "anki-ffe0ea4c950932b8f35f30c9",
+      "front": {
+        "media": [
+          "media/11007c9626bc6e3793ff6136ca3a1640993a438c2bcca96593c7485a3355d41b.png"
+        ]
+      },
+      "back": {
+        "text": "American Samoa"
+      }
+    }
+  ]
+}

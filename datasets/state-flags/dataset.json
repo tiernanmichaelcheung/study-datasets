@@ -1,0 +1,592 @@
+{
+  "schemaVersion": 1,
+  "id": "state-flags",
+  "name": "State Flags",
+  "description": "Imported from an Anki deck.",
+  "version": 1,
+  "cards": [
+    {
+      "id": "anki-252b1cd4c918f3acefe8896c",
+      "front": {
+        "media": [
+          "media/3945a6d69c27004efe4a22d07466999f457562b6714215af8a9e5d5fdd6320a8.png"
+        ]
+      },
+      "back": {
+        "text": "Alabama"
+      }
+    },
+    {
+      "id": "anki-7de828eae04e9408505e01fa",
+      "front": {
+        "media": [
+          "media/403b514969128d2fcaadaca684fcd803ac514f0a7e16e30e3e577d8c63f91858.png"
+        ]
+      },
+      "back": {
+        "text": "Alaska"
+      }
+    },
+    {
+      "id": "anki-e4fc94c7b762645c8bb8338c",
+      "front": {
+        "media": [
+          "media/e25cbb7fcbe964e98ee1b316536021b4088dbfbecb9a8c6a8d7dcd5ec7fbb75f.png"
+        ]
+      },
+      "back": {
+        "text": "Arizona"
+      }
+    },
+    {
+      "id": "anki-13b64f4b139435c0b87ead2d",
+      "front": {
+        "media": [
+          "media/9f9ba2236b480ea53eae5bd435c0fa86bf6738f8c3a3b7a87ddffa7e1ffeea6d.jpg"
+        ]
+      },
+      "back": {
+        "text": "Arkansas"
+      }
+    },
+    {
+      "id": "anki-12599789e9bba2c98160c1d0",
+      "front": {
+        "media": [
+          "media/5b3aed6bc53cac6045060684e4cc2357198de3c2e7af84a84d0b09a7ab8bcbd5.png"
+        ]
+      },
+      "back": {
+        "text": "California"
+      }
+    },
+    {
+      "id": "anki-b6d9d89190d284ea2100999d",
+      "front": {
+        "media": [
+          "media/9e902ae4c2c9be2d08d78384e3398398f02c9b854019734b385b4425a750e7a7.png"
+        ]
+      },
+      "back": {
+        "text": "Colorado"
+      }
+    },
+    {
+      "id": "anki-cb9ff7abbdfcba65550a6698",
+      "front": {
+        "media": [
+          "media/e6c161ad833843ac487d592677d4fc7d49fbc573878cbf7d7a4cfd534b9cca69.png"
+        ]
+      },
+      "back": {
+        "text": "Connecticut"
+      }
+    },
+    {
+      "id": "anki-9d1571d8a6a7c03a34043823",
+      "front": {
+        "media": [
+          "media/8a05efcdc32e7220d22f7eed1bb49a8a560d0100c67a2f597e4c153500dbd62a.jpg"
+        ]
+      },
+      "back": {
+        "text": "Delaware"
+      }
+    },
+    {
+      "id": "anki-9b5287cd357e68c7c678bba6",
+      "front": {
+        "media": [
+          "media/df60f20c736515f4d57346563779665ca8b8f9f6f522a9b08106d772228a83fe.jpg"
+        ]
+      },
+      "back": {
+        "text": "Florida"
+      }
+    },
+    {
+      "id": "anki-6f90889730cbec833224bc8d",
+      "front": {
+        "media": [
+          "media/5948bdd5b2f6576be99127fee2dc420ee56e2d6fe83f86741e037c24dadd4b2b.png"
+        ]
+      },
+      "back": {
+        "text": "Georgia"
+      }
+    },
+    {
+      "id": "anki-102743c0082639dcff2b0983",
+      "front": {
+        "media": [
+          "media/ae0c922feadb95a4c8ce372d67f64ff5462c3db689d2010a68af288f94309928.png"
+        ]
+      },
+      "back": {
+        "text": "Hawaii"
+      }
+    },
+    {
+      "id": "anki-313e0dea6bde2c0e6f094a06",
+      "front": {
+        "media": [
+          "media/92d07ccc582afc93ce8193fb029af69480abe3cce0e947e81692b47286ee9e68.png"
+        ]
+      },
+      "back": {
+        "text": "Idaho"
+      }
+    },
+    {
+      "id": "anki-fb906fc0652acbcc1fe712fd",
+      "front": {
+        "media": [
+          "media/1855a8d6f678be61c417f8f55cdcc3ba0d13b72dc27c4e0e87bb6692c9b65223.png"
+        ]
+      },
+      "back": {
+        "text": "Illinois"
+      }
+    },
+    {
+      "id": "anki-c11d2fb5742041f720ec7bcc",
+      "front": {
+        "media": [
+          "media/4c58c67460ee053a40a46d97276e081ead91ba0f0e46216967db642eb63ade1c.png"
+        ]
+      },
+      "back": {
+        "text": "Indiana"
+      }
+    },
+    {
+      "id": "anki-3a8cfa39c0b07ffc70b81bda",
+      "front": {
+        "media": [
+          "media/dcccfb30a5a3e427f5588615fea5cd15c9997a7cb59df72d2cebbb18629c31ff.png"
+        ]
+      },
+      "back": {
+        "text": "Iowa"
+      }
+    },
+    {
+      "id": "anki-5c16f321e6fb46051dd98190",
+      "front": {
+        "media": [
+          "media/510c9dc1a1a524736cff526b8bd98303f608f08977298a56b2d53f6f2130e465.jpg"
+        ]
+      },
+      "back": {
+        "text": "Kansas"
+      }
+    },
+    {
+      "id": "anki-36e660e7c96c9387eef83298",
+      "front": {
+        "media": [
+          "media/6d596d94c3254b8efe966ae6fab3f81e415a4460e277c5f271a0fe5ad8e12677.png"
+        ]
+      },
+      "back": {
+        "text": "Kentucky"
+      }
+    },
+    {
+      "id": "anki-ea549806a300b5e4e6454692",
+      "front": {
+        "media": [
+          "media/2edbab6b82b0d8076a1e37912a151c09a6a274761de69fe094e61ab7e284f85f.jpg"
+        ]
+      },
+      "back": {
+        "text": "Louisiana"
+      }
+    },
+    {
+      "id": "anki-1096997515a965e3303c3176",
+      "front": {
+        "media": [
+          "media/92651869c9526037e05a30070119264c5fd083234ef6a9adaed7be13f45db48f.jpg"
+        ]
+      },
+      "back": {
+        "text": "Maine"
+      }
+    },
+    {
+      "id": "anki-2ce27a6cc32a4b553316ed0d",
+      "front": {
+        "media": [
+          "media/7640fda860e73c52f0086b49d59283ca0d6a1c4e3a24ca56e3947e529e3ce3a9.jpg"
+        ]
+      },
+      "back": {
+        "text": "Maryland"
+      }
+    },
+    {
+      "id": "anki-f6bfc4230c3069a730289c31",
+      "front": {
+        "media": [
+          "media/94faa4ccf8a3a60e8dfe94638033d15472763e2b027b79d8192ecc0b44054865.png"
+        ]
+      },
+      "back": {
+        "text": "Massachusetts"
+      }
+    },
+    {
+      "id": "anki-57bf461dac53865b8cb63ed0",
+      "front": {
+        "media": [
+          "media/f4acb7e373a1476bc8b819b09ba4e1f58a72de1dd829cc22aa6fba8a68b1d6d8.png"
+        ]
+      },
+      "back": {
+        "text": "Michigan"
+      }
+    },
+    {
+      "id": "anki-65a44274f4ab8977b252f3b6",
+      "front": {
+        "media": [
+          "media/9c6352747b3646e8f6fc194eed31586d3fc9bd0e2d90cd498a844be963b57e46.png"
+        ]
+      },
+      "back": {
+        "text": "Minnesota"
+      }
+    },
+    {
+      "id": "anki-5bdfe8641ebbf96d460ce700",
+      "front": {
+        "media": [
+          "media/ed6e96b34668e00159eac4e8bbaae4738b7cb851eb507089724d40dc52fe32df.png"
+        ]
+      },
+      "back": {
+        "text": "Mississippi"
+      }
+    },
+    {
+      "id": "anki-2f3173e74021f6b28fd46935",
+      "front": {
+        "media": [
+          "media/4a6bd962ebef06f6d0213b488239ef29ff3bcee47777db516e99cb9a547f914d.png"
+        ]
+      },
+      "back": {
+        "text": "Mississippi"
+      }
+    },
+    {
+      "id": "anki-8d33b8e0424baa30d01f7b15",
+      "front": {
+        "media": [
+          "media/a35c225a7438adf6ba8ac5b1b1142b68b66143d7375d6e4ef93e5faeecd0b479.jpg"
+        ]
+      },
+      "back": {
+        "text": "Missouri"
+      }
+    },
+    {
+      "id": "anki-12e4b322c38dc7e20122df70",
+      "front": {
+        "media": [
+          "media/5b710c52a76594a4010a0684cf9ff3f01ae8245a09d68e3fc6f0609409d770e4.png"
+        ]
+      },
+      "back": {
+        "text": "Montana"
+      }
+    },
+    {
+      "id": "anki-f0bf50fe516fe943de41e840",
+      "front": {
+        "media": [
+          "media/70cd2fde56bd377e8588518e0c6e6a48a5731791013a0427b42bedf1b11d12e5.png"
+        ]
+      },
+      "back": {
+        "text": "Nebraska"
+      }
+    },
+    {
+      "id": "anki-f46a07869d7920627202fa25",
+      "front": {
+        "media": [
+          "media/8f65aef0b5b6682be9b74716033b78629d37c74746d6a6b4e92fee9d0d913773.png"
+        ]
+      },
+      "back": {
+        "text": "Nevada"
+      }
+    },
+    {
+      "id": "anki-c22c6667c8311df84566c364",
+      "front": {
+        "media": [
+          "media/3039bdb2615e3228a8e7d54b862a73859262a290744dadb648a8ab68719845ce.jpg"
+        ]
+      },
+      "back": {
+        "text": "New Hampshire"
+      }
+    },
+    {
+      "id": "anki-fcbb4c3c4b961fd189b4ca92",
+      "front": {
+        "media": [
+          "media/6b1987ef664435c4f2c086741bba8a1e35f3ef20da10254d7b2bead728b7debf.png"
+        ]
+      },
+      "back": {
+        "text": "New Jersey"
+      }
+    },
+    {
+      "id": "anki-e086dadb1e5986d1b7672541",
+      "front": {
+        "media": [
+          "media/e4b12a73f0327ea0d29966eb7b60c94455a9790c6b1557fb00b462cd7bd4e010.png"
+        ]
+      },
+      "back": {
+        "text": "New Mexico"
+      }
+    },
+    {
+      "id": "anki-d58789e63dd55016164a4788",
+      "front": {
+        "media": [
+          "media/50c8948f2e7b4c088f0497431401a98718bf4b207b7f04a5b5fc38b1bb43519f.jpg"
+        ]
+      },
+      "back": {
+        "text": "New York"
+      }
+    },
+    {
+      "id": "anki-f5d1296286fe081e0d192d33",
+      "front": {
+        "media": [
+          "media/6ae34eb9e254129d26401262430b58c707539fa1ddf131ddade24843e295de24.jpg"
+        ]
+      },
+      "back": {
+        "text": "North Carolina"
+      }
+    },
+    {
+      "id": "anki-fb5ba98a2d48fed9098c8d8d",
+      "front": {
+        "media": [
+          "media/59b306fe8e67f06ab347b660fb466d635c971565103081cbaf7248e7b82e609f.png"
+        ]
+      },
+      "back": {
+        "text": "North Dakota"
+      }
+    },
+    {
+      "id": "anki-995904b59a603dd672f0c95f",
+      "front": {
+        "media": [
+          "media/a40ed21d2c0ac8a327c71233adaba6fb76805d764da5c8fed50fabafcb17c2b7.jpg"
+        ]
+      },
+      "back": {
+        "text": "Ohio"
+      }
+    },
+    {
+      "id": "anki-3f60036aa9cc6fdb8622d656",
+      "front": {
+        "media": [
+          "media/96f03e937d8084ec434cec4fd9071a83ba720f177a961c33ee0ccd8db530e93d.png"
+        ]
+      },
+      "back": {
+        "text": "Oklahoma"
+      }
+    },
+    {
+      "id": "anki-631cfe0d9d2ba766697f5a4a",
+      "front": {
+        "media": [
+          "media/f997488ef2415580ec17a8f8af01f334cd433cc9e3082ea3b6f76be459a1f469.png"
+        ]
+      },
+      "back": {
+        "text": "Oregon"
+      }
+    },
+    {
+      "id": "anki-6ec1cf5b8eb1dc154992f2ea",
+      "front": {
+        "media": [
+          "media/8eb6596642d7c507b2ce7714b04b3786c989584f6677dead639f923e399ed6aa.png"
+        ]
+      },
+      "back": {
+        "text": "Pennsylvania"
+      }
+    },
+    {
+      "id": "anki-57f573f3156d76d94fbf143c",
+      "front": {
+        "media": [
+          "media/92c7c8215ea2dd6e594b227519ba592b4456671a6cd8efa49df382e0ca8dadff.jpg"
+        ]
+      },
+      "back": {
+        "text": "Rhode Island"
+      }
+    },
+    {
+      "id": "anki-7853c73f0177899d5bf39ad1",
+      "front": {
+        "media": [
+          "media/150254edf788caf85dcc7ca059d7662e6afa1115c8ffd68a8748d73a91e75280.png"
+        ]
+      },
+      "back": {
+        "text": "South Carolina"
+      }
+    },
+    {
+      "id": "anki-300f76d61ff02f0061aaccfa",
+      "front": {
+        "media": [
+          "media/151cd318c602196a1f0ec874cfd527b86ac2cc19efa6c29d53a343c1ebc58890.png"
+        ]
+      },
+      "back": {
+        "text": "South Dakota"
+      }
+    },
+    {
+      "id": "anki-435178d8923dff47a9b100f4",
+      "front": {
+        "media": [
+          "media/814a76b76583312bd9efa7ad71b1e98bc4b1182459ba0def4dd861211cc7587c.jpg"
+        ]
+      },
+      "back": {
+        "text": "Tennessee"
+      }
+    },
+    {
+      "id": "anki-303b7b933b379f32dfd641f8",
+      "front": {
+        "media": [
+          "media/506fa5443cdd8760387bdb049713183bb93ab04880b396e419651edef8a9ea89.jpg"
+        ]
+      },
+      "back": {
+        "text": "Texas"
+      }
+    },
+    {
+      "id": "anki-29def82f9d06ee53e97fe294",
+      "front": {
+        "media": [
+          "media/c8f0da871d0c9db410c6220b1d1f9cc28ecbb94e931fe85e20a26ee25ee1e9e6.png"
+        ]
+      },
+      "back": {
+        "text": "Utah"
+      }
+    },
+    {
+      "id": "anki-62a6ff06dc52b9f787afd7b8",
+      "front": {
+        "media": [
+          "media/0aa7d1f1892546fbbc5b3ec1b1217e6a644af004502b739eaa2843ad78799044.png"
+        ]
+      },
+      "back": {
+        "text": "Utah"
+      }
+    },
+    {
+      "id": "anki-acd4150980abae2816a6a320",
+      "front": {
+        "media": [
+          "media/20e106eff514df0d733e7f4401e50a14f087e80646fb706c0445267d001be154.png"
+        ]
+      },
+      "back": {
+        "text": "Vermont"
+      }
+    },
+    {
+      "id": "anki-a7de892df514e65374cabb1f",
+      "front": {
+        "media": [
+          "media/745e023ee9472b41be9637f2396aec2be467fa93321e8affc8e7bbbe9de91723.jpg"
+        ]
+      },
+      "back": {
+        "text": "Virginia"
+      }
+    },
+    {
+      "id": "anki-da90087d8fd848748da370c0",
+      "front": {
+        "media": [
+          "media/aa3d59c054f3bd4149ace0f8b7aadddccc0ad615f87d7086441c64f4450fae2c.jpg"
+        ]
+      },
+      "back": {
+        "text": "Washington"
+      }
+    },
+    {
+      "id": "anki-4df3a4b44d02459469bb72ad",
+      "front": {
+        "media": [
+          "media/e5059b718d0f53c533926102882711d01d5aceea152fc0a3663f8c414b75d25c.png"
+        ]
+      },
+      "back": {
+        "text": "West Virginia"
+      }
+    },
+    {
+      "id": "anki-dc3059d4b0a41bcc0f858738",
+      "front": {
+        "media": [
+          "media/1ab6a71ad66ec6bec112d1ebd287c9bc1b5c1bd76d0f5bcbf1abb8f2df76aafa.jpg"
+        ]
+      },
+      "back": {
+        "text": "Wisconsin"
+      }
+    },
+    {
+      "id": "anki-236a273c392db02f279dfd1e",
+      "front": {
+        "media": [
+          "media/56977f82e3bb59334c11350e57631895c47f9dc4f907b51ee940b46c7a7cf1aa.png"
+        ]
+      },
+      "back": {
+        "text": "Wyoming"
+      }
+    },
+    {
+      "id": "anki-b78e81f7b436874b15b9f08f",
+      "front": {
+        "media": [
+          "media/602f5385c8e52998833f285308ed0909b37462ab81ee3f63b900d0d210909b1f.jpg"
+        ]
+      },
+      "back": {
+        "text": "Washington D.C."
+      }
+    }
+  ]
+}

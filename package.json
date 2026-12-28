@@ -1,0 +1,19 @@
+{
+  "name": "study-datasets",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@11.25.0",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "validate": "node scripts/publish.mjs --validate",
+    "build": "node scripts/publish.mjs",
+    "create-dataset": "node scripts/create-dataset.mjs",
+    "dev": "node scripts/serve.mjs",
+    "check-versions": "node scripts/check-versions.mjs"
+  },
+  "dependencies": {
+    "zod": "^4.6.7"
+  }
+}
